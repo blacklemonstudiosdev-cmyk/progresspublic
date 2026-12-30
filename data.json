@@ -34,7 +34,22 @@
         }
       ],
       "images": []
+    },
+    {
+      "id": "pmy9vw3ymz8qw",
+      "name": "Soundly for Android",
+      "accent": "#009dff",
+      "font": "Space Grotesk",
+      "percent": 90,
+      "updates": [
+        {
+          "id": "pmy9vwviqtdwk",
+          "date": "2026-12-30",
+          "text": "A version of Soundly for Android. "
+        }
+      ],
+      "images": []
     }
   ],
-  "updatedAt": "2026-12-30T08:39:27.809Z"
+  "updatedAt": "2026-12-30T08:41:03.733Z"
 }
