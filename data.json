@@ -1,3 +1,25 @@
 {
-  "products": []
+  "products": [
+    {
+      "id": "pmy9voh71aq59",
+      "name": "The Last Keeping",
+      "accent": "#99a2b3",
+      "font": "Space Grotesk",
+      "percent": 5,
+      "updates": [
+        {
+          "id": "pmy9vq35ls1ga",
+          "date": "2026-12-30",
+          "text": "In the kingdom of Aldremere, the ground and the havens existed in balance. Keepers would maintain that balance between the ground and the sky.\n\n5 havens held aloft by beams above the 9 regions on the ground. The origins of the beams themselves and the start of the Keeping itself is lost to time. \n\nBut now, that balance is fading. \n\nTravel across the land and sky to restore that balance, discover the history of the ancient beams and stop whoever is destroying that balance. \n\n_________________________________________\n\nThe Last Keeping is a metroidvania game, similar to Hollow Knight or Maskborne. It will feature completely hand-drawn animations, characters and backgrounds, and beautiful scenery. \n\nDevelopment starts between May and August 2027."
+        }
+      ],
+      "images": [
+        {
+          "path": "images/1798619755531-tlk-461l.jpg",
+          "caption": "Official Title Branding"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-30T08:36:37.097Z"
 }
