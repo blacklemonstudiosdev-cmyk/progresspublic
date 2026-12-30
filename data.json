@@ -64,7 +64,22 @@
         }
       ],
       "images": []
+    },
+    {
+      "id": "pmy9w2n651qzr",
+      "name": "Mosaic Browser",
+      "accent": "#ff8800",
+      "font": "Space Grotesk",
+      "percent": 0,
+      "updates": [
+        {
+          "id": "pmy9w311pzgki",
+          "date": "2026-12-30",
+          "text": "The first ever browser that can switch between Chromium and Mozilla. It's completely customisable with a complete drag and drop canvas to make the browser truly for you. \n\nReleases late 2027, with Beta Testing opening on 13th March. "
+        }
+      ],
+      "images": []
     }
   ],
-  "updatedAt": "2026-12-30T08:44:32.236Z"
+  "updatedAt": "2026-12-30T08:45:49.094Z"
 }
