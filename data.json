@@ -19,7 +19,22 @@
           "caption": "Official Title Branding"
         }
       ]
+    },
+    {
+      "id": "pmy9vt0q0tufw",
+      "name": "Nexus v2.2.0",
+      "accent": "#8623c7",
+      "font": "Space Grotesk",
+      "percent": 0,
+      "updates": [
+        {
+          "id": "pmy9vuevk0a3a",
+          "date": "2026-12-30",
+          "text": "The next update for Nexus with numerous bug fixes. "
+        }
+      ],
+      "images": []
     }
   ],
-  "updatedAt": "2026-12-30T08:36:37.097Z"
+  "updatedAt": "2026-12-30T08:39:27.809Z"
 }
