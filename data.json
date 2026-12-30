@@ -109,7 +109,22 @@
         }
       ],
       "images": []
+    },
+    {
+      "id": "pmy9w7k5vu9sg",
+      "name": "Beta Testing Program",
+      "accent": "#ffffff",
+      "font": "Space Grotesk",
+      "percent": 0,
+      "updates": [
+        {
+          "id": "pmy9w81gk6iim",
+          "date": "2026-12-30",
+          "text": "Just the Beta Testing Program for initially Mosaic Browser, but more products may appear there later. Join the program to earn rewards such as discounts. \n\nReleasing 13th March."
+        }
+      ],
+      "images": []
     }
   ],
-  "updatedAt": "2026-12-30T08:48:20.337Z"
+  "updatedAt": "2026-12-30T08:49:36.837Z"
 }
