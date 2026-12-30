@@ -55,7 +55,7 @@
       "name": "Lemon Studio",
       "accent": "#ffea00",
       "font": "Space Grotesk",
-      "percent": 0,
+      "percent": 30,
       "updates": [
         {
           "id": "pmy9vyhswn8ke",
@@ -70,7 +70,7 @@
       "name": "Mosaic Browser",
       "accent": "#ff8800",
       "font": "Space Grotesk",
-      "percent": 0,
+      "percent": 20,
       "updates": [
         {
           "id": "pmy9w311pzgki",
@@ -85,7 +85,7 @@
       "name": "Outpost",
       "accent": "#b39500",
       "font": "Space Grotesk",
-      "percent": 0,
+      "percent": 70,
       "updates": [
         {
           "id": "pmy9w4sa23g9a",
@@ -100,7 +100,7 @@
       "name": "The Big QOL App",
       "accent": "#4a5640",
       "font": "Space Grotesk",
-      "percent": 0,
+      "percent": 50,
       "updates": [
         {
           "id": "pmy9w6n1rso6r",
@@ -126,5 +126,5 @@
       "images": []
     }
   ],
-  "updatedAt": "2026-12-30T08:49:36.837Z"
+  "updatedAt": "2026-12-30T08:50:25.336Z"
 }
