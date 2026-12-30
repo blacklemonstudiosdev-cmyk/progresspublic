@@ -79,7 +79,22 @@
         }
       ],
       "images": []
+    },
+    {
+      "id": "pmy9w4b2mrktk",
+      "name": "Outpost",
+      "accent": "#b39500",
+      "font": "Space Grotesk",
+      "percent": 0,
+      "updates": [
+        {
+          "id": "pmy9w4sa23g9a",
+          "date": "2026-12-30",
+          "text": "A simple app to let you monitor everything - notifications, server uptime, connections, API Key usage, and many, many more. Releasing 25th January. "
+        }
+      ],
+      "images": []
     }
   ],
-  "updatedAt": "2026-12-30T08:45:49.094Z"
+  "updatedAt": "2026-12-30T08:46:54.484Z"
 }
