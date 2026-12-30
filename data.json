@@ -94,7 +94,22 @@
         }
       ],
       "images": []
+    },
+    {
+      "id": "pmy9w5urp0y4d",
+      "name": "The Big QOL App",
+      "accent": "#4a5640",
+      "font": "Space Grotesk",
+      "percent": 0,
+      "updates": [
+        {
+          "id": "pmy9w6n1rso6r",
+          "date": "2026-12-30",
+          "text": "An app for MacOS so far, that brings 200+ features that make MacOS better and easier to use, both for daily driving and in the long term. Releasing 13th March. "
+        }
+      ],
+      "images": []
     }
   ],
-  "updatedAt": "2026-12-30T08:46:54.484Z"
+  "updatedAt": "2026-12-30T08:48:20.337Z"
 }
